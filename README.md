@@ -34,16 +34,16 @@ An interactive Python simulator developed for the ME2220 course project. The pro
 ## Screenshots
 
 ### Main Interface
-
+![Main Interface](main%20window%20overview.png)
 
 ### Mechanism Animation
-
+![Mechanism Animation](simulation.png)
 
 ### Velocity and Acceleration Analysis
-
+![Velocity and Acceleration Analysis](velocity%20and%20acceleration%20analysis.png)
 
 ### Dynamic Torque Analysis
-
+![Dynamic Torque Analysis](torque%20analysis.png)
 
 ## Project Information
 
